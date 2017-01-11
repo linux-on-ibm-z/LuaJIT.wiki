@@ -9,7 +9,7 @@ For more information about the LuaJIT project please visit: http://luajit.org/.
 LuaJIT 2.1.0 for IBM Linux on z/Systems has been successfully built on the following operating systems:
 
 * RHEL 6.5/7.2
-* SUSE 12 SP1
+* SLES 12 SP1
 * Ubuntu 16.04
 
 You will also need to have the standard C development tools (gcc, make, etc.) installed.
