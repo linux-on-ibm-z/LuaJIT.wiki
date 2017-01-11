@@ -1,12 +1,12 @@
-## Building LuaJIT 2.1.0 for IBM Linux on z/Systems (experimental)
+## Building LuaJIT 2.1.0 for Linux on IBM z/Systems (experimental)
 
-*Please note: the LuaJIT port to IBM Linux on z/Systems is incomplete and should be considered experimental at this time.*
+*Please note: the LuaJIT port to Linux on IBM z/Systems is incomplete and should be considered experimental at this time.*
 
 For more information about the LuaJIT project please visit: http://luajit.org/.
 
 ### Pre-requisites
 
-LuaJIT 2.1.0 for IBM Linux on z/Systems has been successfully built on the following operating systems:
+LuaJIT 2.1.0 for Linux on IBM z/Systems has been successfully built on the following operating systems:
 
 * RHEL 6.5/7.2
 * SLES 12 SP1
